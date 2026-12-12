@@ -121,6 +121,7 @@ local BLOCKED_LUA = {
 
     -- rp_nycity 
     ["6dee6cdba044c7ffd14d847e2e664288"] = true, -- RunConsoleCommand('say', '/y Looking for trouble, punk?')
+    ["67bce46f409515e1d5bed52dc74da295"] = true, -- RunConsoleCommand('r_screenoverlay','gm_libera/lb_screen_noise')
 }
 
 -- Maps where ALLOWED_LUA hashes are honored; other maps only run ALWAYS_ALLOWED_LUA
