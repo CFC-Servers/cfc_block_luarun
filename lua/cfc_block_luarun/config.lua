@@ -90,6 +90,10 @@ local ALLOWED_LUA = {
     ["2dbc863e8715d3f2ba354d5bc7fbb767"] = true, -- include('server/button6_enable.lua')
     ["5cc295eda53f3ed7d24568240c2dcf49"] = true, -- include('server/button6_disable.lua')
 
+    -- gm_novenka_improved
+    ["6eb7bcc5c05cf7be9eaac66ea6c83da8"] = true, -- TRIGGER_PLAYER:Flashlight( false ); TRIGGER_PLAYER:AllowFlashlight( false )
+    ["87e38c68ee58a92f453588c3f444a714"] = true, -- TRIGGER_PLAYER:Flashlight( true ); TRIGGER_PLAYER:AllowFlashlight( true )
+
     -- zgr_k9
     ["c793c07f178837e196b6e0ea6f89f980"] = true, -- include('bon.lua') -- NOTE: This is for the Bon nextbot in this map
 }
@@ -139,6 +143,7 @@ local ALLOWED_MAPS = {
     gm_vyten = true,
     rp_construct_b5 = true,
     gm_middlebridge = true,
+    gm_novenka_improved = true,
     zgr_k9 = true,
     gm_gmall_2 = true,
 }
